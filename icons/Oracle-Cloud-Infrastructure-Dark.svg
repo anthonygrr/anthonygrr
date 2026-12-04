@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Fondo -->
+  <rect width="256" height="256" fill="#242938" rx="60" />
+
+  <!-- Contenedor centrado del logotipo -->
+  <g transform="translate(18, 62)">
+    <!-- Silueta de la nube -->
+    <path d="M 35 118 
+             H 185 
+             A 26 26 0 0 0 183 66 
+             A 32 32 0 0 0 144 38 
+             A 42 42 0 0 0 65 44 
+             A 28 28 0 0 0 40 70 
+             A 25 25 0 0 0 35 118 Z" 
+          fill="#FFFFFF" 
+          stroke="#B2B2B2" 
+          stroke-width="3.2" 
+          stroke-linejoin="round" />
+
+    <!-- Logotipo textual ORACLE (trazos geométricos oficiales) -->
+    <g fill="#C74634" transform="translate(55, 65) scale(0.30)">
+      <!-- O -->
+      <path d="M 22 0 H 54 A 22 22 0 0 1 54 44 H 22 A 22 22 0 0 1 22 0 Z M 22 9 A 13 13 0 0 0 22 35 H 54 A 13 13 0 0 0 54 9 Z" />
+      <!-- R -->
+      <path d="M 86 0 H 124 A 16 16 0 0 1 124 32 H 112 L 136 44 H 120 L 98 32 H 95 V 44 H 86 Z M 95 9 V 23 H 124 A 7 7 0 0 0 124 9 Z" />
+      <!-- A -->
+      <path d="M 166 0 L 194 44 H 183 L 177 34 H 153 L 147 44 H 137 Z M 165 11 L 157 25 H 173 Z" />
+      <!-- C -->
+      <path d="M 222 0 H 250 V 9 H 222 A 13 13 0 0 0 222 35 H 250 V 44 H 222 A 22 22 0 0 1 222 0 Z" />
+      <!-- L -->
+      <path d="M 260 0 H 269 V 35 H 302 V 44 H 260 Z" />
+      <!-- E -->
+      <path d="M 332 0 H 364 V 9 H 332 A 13 13 0 0 0 320 18 H 360 V 26 H 320 A 13 13 0 0 0 332 35 H 364 V 44 H 332 A 22 22 0 0 1 332 0 Z" />
+      <!-- Símbolo ® -->
+      <circle cx="373" cy="5" r="4" fill="none" stroke="#C74634" stroke-width="1.2" />
+      <text x="373" y="7" font-family="Arial, sans-serif" font-size="5.5" font-weight="bold" text-anchor="middle">R</text>
+    </g>
+
+    <!-- Línea divisoria -->
+    <line x1="56" y1="88" x2="168" y2="88" stroke="#000000" stroke-width="1.4" />
+
+    <!-- Texto CLOUD -->
+    <text x="115" y="106" 
+          font-family="Arial, Helvetica, sans-serif" 
+          font-size="16" 
+          font-weight="700" 
+          letter-spacing="0.1" 
+          fill="#000000" 
+          text-anchor="middle">CLOUD</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Antonio Gonzalez — Computer Systems Engineer | Java FullStack Developer">
+  <title>Antonio Gonzalez — Computer Systems Engineer | Java FullStack Developer</title>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1200" height="300" fill="#080706" stroke="#1A1815" stroke-width="1" />
+
+  <!-- Left edge accent bar -->
+  <rect x="0" y="0" width="4" height="300" fill="#E5502E" />
+
+  <!-- Top row -->
+  <text x="48" y="40" font-family="Courier New, monospace" font-size="12" letter-spacing="2.4" fill="#54504A">// PROFILE</text>
+  <circle cx="940" cy="36" r="4" fill="#7EB58C" />
+  <text x="1152" y="40" text-anchor="end" font-family="Courier New, monospace" font-size="12" letter-spacing="2.4" fill="#7EB58C">OPEN TO OPPORTUNITIES</text>
+
+  <!-- Main title -->
+  <text x="48" y="170" font-family="Arial Narrow, Impact, Helvetica, sans-serif" font-weight="700" font-size="88" letter-spacing="2" fill="#F0EAE0">ANTONIO GONZALEZ</text>
+
+  <!-- Accent underline -->
+  <rect x="48" y="195" width="140" height="3" fill="#E5502E" />
+
+  <!-- Role line -->
+  <text x="48" y="240" font-family="Courier New, monospace" font-size="14" letter-spacing="3" fill="#9A9188">COMPUTER SYSTEMS ENGINEER  ·  JAVA FULLSTACK DEVELOPER</text>
+
+  <!-- Bottom-right caption -->
+  <text x="1152" y="280" text-anchor="end" font-family="Courier New, monospace" font-size="10" letter-spacing="1.4" fill="#54504A">// 2026</text>
+</svg>
